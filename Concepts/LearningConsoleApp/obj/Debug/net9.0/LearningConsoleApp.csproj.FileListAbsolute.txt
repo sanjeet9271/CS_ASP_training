@@ -1,0 +1,14 @@
+C:\Users\skumar10\Documents\DotnetAPI\Concepts\LearningConsoleApp\bin\Debug\net9.0\LearningConsoleApp.exe
+C:\Users\skumar10\Documents\DotnetAPI\Concepts\LearningConsoleApp\bin\Debug\net9.0\LearningConsoleApp.deps.json
+C:\Users\skumar10\Documents\DotnetAPI\Concepts\LearningConsoleApp\bin\Debug\net9.0\LearningConsoleApp.runtimeconfig.json
+C:\Users\skumar10\Documents\DotnetAPI\Concepts\LearningConsoleApp\bin\Debug\net9.0\LearningConsoleApp.dll
+C:\Users\skumar10\Documents\DotnetAPI\Concepts\LearningConsoleApp\bin\Debug\net9.0\LearningConsoleApp.pdb
+C:\Users\skumar10\Documents\DotnetAPI\Concepts\LearningConsoleApp\obj\Debug\net9.0\LearningConsoleApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\skumar10\Documents\DotnetAPI\Concepts\LearningConsoleApp\obj\Debug\net9.0\LearningConsoleApp.AssemblyInfoInputs.cache
+C:\Users\skumar10\Documents\DotnetAPI\Concepts\LearningConsoleApp\obj\Debug\net9.0\LearningConsoleApp.AssemblyInfo.cs
+C:\Users\skumar10\Documents\DotnetAPI\Concepts\LearningConsoleApp\obj\Debug\net9.0\LearningConsoleApp.csproj.CoreCompileInputs.cache
+C:\Users\skumar10\Documents\DotnetAPI\Concepts\LearningConsoleApp\obj\Debug\net9.0\LearningConsoleApp.dll
+C:\Users\skumar10\Documents\DotnetAPI\Concepts\LearningConsoleApp\obj\Debug\net9.0\refint\LearningConsoleApp.dll
+C:\Users\skumar10\Documents\DotnetAPI\Concepts\LearningConsoleApp\obj\Debug\net9.0\LearningConsoleApp.pdb
+C:\Users\skumar10\Documents\DotnetAPI\Concepts\LearningConsoleApp\obj\Debug\net9.0\LearningConsoleApp.genruntimeconfig.cache
+C:\Users\skumar10\Documents\DotnetAPI\Concepts\LearningConsoleApp\obj\Debug\net9.0\ref\LearningConsoleApp.dll
