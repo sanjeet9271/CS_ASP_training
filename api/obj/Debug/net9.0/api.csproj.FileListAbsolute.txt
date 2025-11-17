@@ -158,3 +158,4 @@ C:\Users\skumar10\Documents\DotnetAPI\api\bin\Debug\net9.0\Microsoft.IdentityMod
 C:\Users\skumar10\Documents\DotnetAPI\api\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
 C:\Users\skumar10\Documents\DotnetAPI\api\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
 C:\Users\skumar10\Documents\DotnetAPI\api\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\skumar10\Documents\DotnetAPI\api\obj\Debug\net9.0\api.sourcelink.json

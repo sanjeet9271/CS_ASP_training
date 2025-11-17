@@ -3,14 +3,14 @@ using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.IdentityModel.Tokens;
 using System.Text;
-using api.Data;
-using api.Models;
-using api.Interfaces;
-using api.Repositories;
+using api.Infrastructure.Data;
+using api.Core.Models;
+using api.Application.Interfaces;
+using api.Infrastructure.Repositories;
 using FluentValidation.AspNetCore;
 using FluentValidation;
-using api.Middleware;
-using api.Services;
+using api.API.Middleware;
+using api.Application.Services;
 
 var builder = WebApplication.CreateBuilder(args);
 
