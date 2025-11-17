@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LearningWebAPI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f64364dfc52f9114795c17f772fd2b5deb2cf41d")]
 [assembly: System.Reflection.AssemblyProductAttribute("LearningWebAPI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LearningWebAPI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
